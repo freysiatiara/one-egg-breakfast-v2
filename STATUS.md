@@ -72,3 +72,6 @@ generous breakfast plate.
 
 - Run 1 and run 2: output byte-identical to `breakfast.png`
   (same sha256 `855fbe83…`), mode 0644, PNG 302x130, 42,883 bytes.
+- Re-verified after the main.py hardening edit (1 MiB gate guard +
+  output-parent creation): two fresh runs from a foreign cwd again
+  byte-identical, same sha256, mode 0644.
